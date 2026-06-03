@@ -1,0 +1,12 @@
+Titanic Dataset EDA report
+1. Overview
+    - The dataset contains information about passengers on the Titanic, including whether they survived or not. It has 891 rows and 12 columns, with features such as PassengerId, Survived, Pclass, Name.
+    - Missing values handled by filling with median for Age and mode for Embarked values.
+    
+2. Key Findings
+    - Survival rate is higher for 1st class passengers compared to 2nd and 3rd class. (62% for 1st class, 47% for 2nd class, and 24% for 3rd class)
+    - Majority of passengers were aged between 20 and 40 years old, with a median age of 28.
+    - A positive correlation exists between Fare and Survival.
+
+3. Visual Insights
+    - Screenshots
